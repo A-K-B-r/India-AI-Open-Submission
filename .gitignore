@@ -1,0 +1,6 @@
+# Exclude large local DB and raw competition CSVs (place raw CSVs in data/raw/ to reproduce)
+data/zippto.db
+data/raw/
+__pycache__/
+*.pyc
+.DS_Store
